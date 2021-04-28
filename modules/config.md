@@ -1,0 +1,1 @@
+`tqt.config` could configure each type of bitwidth.
