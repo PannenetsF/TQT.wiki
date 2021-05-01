@@ -1,1 +1,0 @@
-`tqt.utils` will do the quantization, folding and bn freezing for the whole net work.
